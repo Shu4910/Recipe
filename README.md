@@ -26,6 +26,9 @@
 
 ## レシピ一覧
 
+### 汁物・スープ（`soup/`）
+- [豆乳麻辣湯（マーラータン）](./soup/malatan.md)
+
 ### お菓子・デザート（`sweets/`）
 - [陳皮ピール（オランジェット風）](./sweets/chinpi-peel.md)
 - [陳皮と紅茶のクッキー](./sweets/chinpi-tea-cookie.md)
