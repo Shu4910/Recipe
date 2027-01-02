@@ -29,6 +29,9 @@
 ### 汁物・スープ（`soup/`）
 - [豆乳麻辣湯（マーラータン）](./soup/malatan.md)
 
+### ご飯もの・麺類（`rice-noodles/`）
+- [宮崎風 辛麺（市販の生ラーメン再現）](./rice-noodles/karamen.md)
+
 ### お菓子・デザート（`sweets/`）
 - [陳皮ピール（オランジェット風）](./sweets/chinpi-peel.md)
 - [陳皮と紅茶のクッキー](./sweets/chinpi-tea-cookie.md)
